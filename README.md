@@ -16,7 +16,8 @@ To assemble the individual mechanical links and base components into a linkage m
 6. Save and inspect the completed assembly.
 
 ## Output Screenshot
-![Experiment 07 – Linkage assembly](Screenshots/Experiment-07.webp)
+<img width="1600" height="893" alt="image" src="https://github.com/user-attachments/assets/f8817805-a638-44c0-8d41-2aad75297424" />
+
 
 ## Result
 The mechanical linkage assembly was created with its base plate and connected link components positioned in CATIA Assembly Design.
